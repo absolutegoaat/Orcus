@@ -30,11 +30,11 @@ Restore the repository's NuGet packages before building. If package restore is d
 
    `Orcus` → `Orcus.Administration.Resources` → `Orcus.Administration.ViewModels` → `Orcus.Administration` → `Orcus.Test`
 
+   I recommend building the project in that specific order then rebuild the entire solution.
+
 ### Recommended Build Procedure
 
-Build the solution using **Build > Rebuild Solution** the first time, or after deleting generated output. The `Orcus` project should produce:
-
-`Orcus\bin\Release\NET40\Orcus.exe`
+Build the solution using **Build > Rebuild Solution** the first time, or after deleting generated output.
 
 Then use **Build > Build Solution** for subsequent incremental builds. If XAML reports that types such as `ViewData` or `DataManagerViewModel` do not exist, first verify that `Orcus.Administration.ViewModels.dll` was successfully generated before changing XAML namespaces.
 
