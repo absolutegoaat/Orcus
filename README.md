@@ -19,7 +19,7 @@ Restore the repository's NuGet packages before building. If package restore is d
 ### Build Configuration
 
 1. Open the solution in Visual Studio.
-2. Select **Release** and **Any CPU** in the configuration toolbar.
+2. Select **Release** and **Any CPU** in the configuration toolbar. (IMPORTANT!!)
 3. Open **Build > Configuration Manager** and ensure these projects are selected for build:
    - `Orcus`
    - `Orcus.Administration.Resources`
